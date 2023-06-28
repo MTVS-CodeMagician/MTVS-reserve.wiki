@@ -2,7 +2,7 @@
 
 * [[USECASE]]
 * [[ERD]]
-* [[git-flow]]
+* [[Git-flow]]
 
 
 ## 기능
