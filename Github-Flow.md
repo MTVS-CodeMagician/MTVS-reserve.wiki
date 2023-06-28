@@ -46,3 +46,8 @@ hotfix 브랜치나 feature 브랜치를 구분하지 않는다. 다만 우선�
 
 
 ![image](https://github.com/MTVS-CodeMagician/MTVS-reserve/assets/136250818/e74f760e-7bef-49c6-95c3-435c99871720)
+
+
+
+### 참고자료
+https://velog.io/@kw2577/Git-branch-%EC%A0%84%EB%9E%B5
