@@ -25,3 +25,16 @@
 ### 4) 관계(Relation)
 액터와 유스케이스 사이의 의미있는 관계를 나타낸다. 
 종류는 연관(Association), 의존(Dependency), 일반화(Generalization)이 있으며 의존관계는 포함(Include), 확장(Extend)로 나눠진다.
+
+1. 연관관계(Association)는 유스케이스와 액터간의 상호작용이 있음을 표현한다
+2. 포함 관계(Include)는 하나의 유스케이스가 다른 유스케이스의 실행을 전제로 할 때 형성되는 관계이다.
+3. 확장 관계(Extend)는 확장 기능 유스케이스와 확장 대상 유스케이스 사이에 형성 되는 관계이다.
+4. 일반화 관계(Generalization)는 유사한 유스케이스 또는 액터를 모아 추상화한 유스케이스 또는 액터와 연결시켜 그룹을 만들어 이해도를 높이기 위한 관계이다.
+
+
+
+참고자료
+https://googry.tistory.com/2
+https://narup.tistory.com/70
+https://gnaseel.tistory.com/22
+
