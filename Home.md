@@ -1,8 +1,6 @@
-## Wiki 목록
----
+# Wiki 목록
 
-## 사용기술
-
+### 기능
 * [[USECASE]]
 * [[ERD]]
 * [[Git-flow]]
@@ -10,4 +8,6 @@
 * [[Notion]]
 
 
-## 기능
+### 구성
+* [[Notion]]
+* [[Notion]]
