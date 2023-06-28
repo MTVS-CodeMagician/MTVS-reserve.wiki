@@ -13,6 +13,6 @@
 * [[USECASE]]
 * [[ERD]]
 * [[Github-Flow]]
+* [[Flow-Chart]]
 * [Figma](https://www.figma.com/)
-* [Flow-Chart](https://blog.naver.com/ycpiglet/222113989214)
 
