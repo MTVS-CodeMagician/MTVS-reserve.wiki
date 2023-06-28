@@ -14,5 +14,4 @@
 * [[ERD]]
 * [[Github-Flow]]
 * [[Flow-Chart]]
-* [Figma](https://www.figma.com/)
-
+* [[Figma]]
