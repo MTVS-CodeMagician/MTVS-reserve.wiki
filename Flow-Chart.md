@@ -3,7 +3,9 @@
 순서도는 어떠한 일을 처리하는 과정을 순서대로 간단한 기호와 도형으로 도식화한 것을 의미한다.
 미리 정의된 기호와 연결선으로 알고리즘이나 프로그램의 논리 혹은 흐름을 그림으로 표현하는 방법이다.
 이러한 순서도는 여러 분야에서 프로세스나 문제의 분석, 기획, 디자인, 설계나 관리, 문서 작성 등 폭넓게 활용되고 있다.
-![image](https://github.com/MTVS-CodeMagician/MTVS-reserve/assets/136250818/63702507-db24-4bad-90d6-618dee463b93)
+
+![image](https://github.com/MTVS-CodeMagician/MTVS-reserve/assets/136250818/873ffd79-b4e7-492a-852d-63c2f1b062d4)
+
 
 
 ## 플로우차트의 장점
