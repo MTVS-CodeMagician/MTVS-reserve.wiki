@@ -10,5 +10,5 @@
 * [[USECASE]]
 * [[ERD]]
 * [[Github-Flow]]
-* [[Figma]]
 * [[Flow-Chart]]
+* [[Figma]]
