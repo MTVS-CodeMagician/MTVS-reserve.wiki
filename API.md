@@ -5,6 +5,6 @@
 ## Reservation Package
 | Tables   |      Are      |  Cool |
 |----------|:-------------:|------:|
-| col 1 is |  left-aligned | $1600 |
+| save |  void | 선택된 예약 저장 로직|
 | col 2 is |    centered   |   $12 |
 | col 3 is | right-aligned |    $1 |
