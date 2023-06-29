@@ -3,8 +3,8 @@
 ## Board Package
 
 ## Reservation Package
-|   | 리턴 타입 | 메소드 이름 | 매개변수 |     역할     |
-|---|----------|-   --|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+|  ||  return  |  method name  |  parameter || role |
+|--||----------|:-------------:|:----------:||------|
+|  || col 1 is |  left-aligned |            ||      |
+|  || col 2 is |    centered   |            ||      |
+|  || col 3 is | right-aligned |            ||      |
