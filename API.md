@@ -1,4 +1,11 @@
 ## Member Package
+|num   | Name  | return   | parameter  | role  |
+|---|---|---|---|---|
+| 1  | save  | MemberDTO  | MemberDTO  | 회원정보저장 method|
+| 2  | duplicationCheckById  | MemberDTO    |  String loginId | parameter에 회원 data 조회 method|
+| 3  | findAll |  List < MemberDTO >     | X  | 모든 유저의 정보 조회 method|
+| 4  | findByLoginId| MemberDTO | String LoginId | parameter에 입력한 아이디에 해당하는 회원조회 method|
+| 5 | login| MemberDTO| String loginId, String password | parameter에 입력한 id, password에 맞는 회원 로그인 method|
 
 ## Board Package
 |num   | Name  | return   | parameter  | role  |
