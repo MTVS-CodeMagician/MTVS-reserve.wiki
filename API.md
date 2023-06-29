@@ -1,6 +1,14 @@
 ## Member Package
 
 ## Board Package
+|num   | Name  | return   | parameter  | role  |
+|---|---|---|---|---|
+| 1  |  savePost  |   boardRepository   |  BoardDTO  |  게시판 글 저장 method  |
+| 2  |   getBoardList  | List < BoardDTO >  |  x  |  게시판 글 목록 출력 method|
+| 3  |  getPost  |  BoardDTO  |   Long id   |  게시판 글 조회 method  |
+| 4  |  edit  |  boardEdit  |  Long id, Model  |  게시판 글 수정 method  |
+| 5  | deletePost | boardRepository | Long id | 게시판 글 삭제 method|
+
 
 ## Reservation Package
 
